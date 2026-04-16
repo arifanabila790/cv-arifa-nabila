@@ -1,0 +1,134 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to bottom, #dff6ff, #ffffff);
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 600px;
+  margin: 40px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  position: relative;
+  transition: 0.3s;
+}
+
+.container:hover {
+  transform: scale(1.02);
+}
+
+/* Profile */
+.profile {
+  text-align: center;
+}
+
+.profile img {
+  width: 120px;
+  border-radius: 50%;
+  border: 4px solid #aee2ff;
+}
+
+h1 {
+  color: #5dade2;
+}
+
+.section {
+  margin-top: 20px;
+}
+
+h2 {
+  color: #5dade2;
+  border-bottom: 2px dashed #aee2ff;
+  padding-bottom: 5px;
+}
+
+/* BUBBLE DASAR */
+.bubble {
+  position: absolute;
+  bottom: -100px;
+  border-radius: 50%;
+  background: rgba(173, 216, 230, 0.4);
+  animation: naik 10s infinite ease-in;
+}
+
+/* Variasi bubble */
+.b1 {
+  width: 60px;
+  height: 60px;
+  left: 10%;
+  animation-duration: 8s;
+}
+
+.b2 {
+  width: 80px;
+  height: 80px;
+  left: 50%;
+  animation-duration: 12s;
+}
+
+.b3 {
+  width: 40px;
+  height: 40px;
+  left: 80%;
+  animation-duration: 10s;
+}
+
+/* Animasi naik */
+@keyframes naik {
+  0% {
+    transform: translateY(0);
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-800px);
+    opacity: 0;
+  }
+}
+
+/* Hiasan lucu */
+.container::after {
+  content: "☁️";
+  font-size: 40px;
+  position: absolute;
+  top: 10px;
+  right: 20px;
+}
+.dark-btn {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  background: #5dade2;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.dark {
+  background: #1e1e2f;
+  color: white;
+}
+
+.dark .container {
+  background: #2c2c3e;
+}
+.container:hover {
+  box-shadow: 0 0 25px rgba(93, 173, 226, 0.6);
+}
+body::before {
+  content: "💙 ☁️ 🫧 💫";
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  font-size: 20px;
+  opacity: 0.5;
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
+      rel="stylesheet"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <button onclick="toggleDarkMode()" class="dark-btn">🌙 Dark Mode</button>
+    <title>CV Arifa</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="profile">
+        <div style="text-align: center"></div>
+        <img src="foto.jpg" />
+        <h1>Arifa Nabila</h1>
+        <p>230705129</p>
+        <p>Mahasiswa Teknologi Informasi</p>
+      </div>
+
+      <div class="section">
+        <h2>Tentang</h2>
+        <p>
+          Saya sangat suka memotret gambar apapun yang terlihat menarik dan saya
+          juga suka makan.
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>Pendidikan</h2>
+        <ul>
+          <li>MAS Ruhul Islam Anak Bangsa</li>
+          <li>S1 Teknologi Informasi</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>Skill</h2>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>Word</li>
+          <li>Excel</li>
+          <li>Badminton</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>Kontak</h2>
+        <p>Email: arifanabila225@gmail.com</p>
+        <p>Instagram: @arifanbla_</p>
+      </div>
+    </div>
+    <script>
+      const text =
+        "Saya adalah mahasiswa IT yang tertarik pada Web Development dan Cybersecurity.";
+      let i = 0;
+
+      function ketik() {
+        if (i < text.length) {
+          document.getElementById("typing").innerHTML += text.charAt(i);
+          i++;
+          setTimeout(ketik, 50);
+        }
+      }
+
+      ketik();
+    </script>
+  </body>
+  <div class="bubble b1"></div>
+  <div class="bubble b2"></div>
+  <div class="bubble b3"></div>
+</html>
+<footer style="text-align: center; margin-top: 20px">
+  <p>Made with 💙 by Arifa</p>
+</footer>
